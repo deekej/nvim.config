@@ -42,6 +42,7 @@
 | `H` | Neo-tree | Toggle hidden files |
 | `s` / `S` | Neo-tree | Open in vertical / horizontal split |
 | `t` | Neo-tree | Open in new tab |
+| `gx` | Neo-tree | Open selected file or folder in external default app |
 
 ---
 

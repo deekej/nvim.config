@@ -8,7 +8,18 @@ return {
     },
     opts = {
       close_if_last_window = true,
-      window = { width = 40 },
+      window = {
+        width = 40,
+        mappings = {
+          ["gx"] = function(state)
+            local node = state.tree:get_node()
+            local path = node and (node.path or node:get_id())
+            if path then
+              vim.ui.open(path)
+            end
+          end,
+        },
+      },
       filesystem = {
         filtered_items = { visible = true, hide_dotfiles = false, hide_gitignored = false },
         follow_current_file = { enabled = true },
