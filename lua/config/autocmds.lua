@@ -19,6 +19,15 @@ autocmd("BufReadPost", {
   end,
 })
 
+-- High-contrast Insert mode cursor color across light and dark themes
+autocmd("ColorScheme", {
+  group = augroup("CustomCursorColors", { clear = true }),
+  callback = function()
+    local bg = vim.o.background == "light" and "#c84053" or "#ffa066"
+    vim.api.nvim_set_hl(0, "iCursor", { fg = "#ffffff", bg = bg })
+  end,
+})
+
 -- Start in Insert mode for git commit messages
 autocmd("FileType", {
   group = augroup("GitCommitInsert", { clear = true }),

@@ -14,6 +14,9 @@ opt.cursorline = true
 opt.number = true
 opt.signcolumn = "yes"
 
+-- Cursor shape and mode-specific highlight groups (triggers OSC 12 in Ghostty)
+opt.guicursor = "n-v-c-sm:block-Cursor,i-ci-ve:ver25-iCursor,r-cr-o:hor20-Cursor"
+
 -- Spelling
 opt.spelllang = "en"
 opt.spell = false
