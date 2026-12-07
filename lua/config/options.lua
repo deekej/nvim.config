@@ -87,6 +87,20 @@ opt.diffopt:append({
 -- Syntax perf
 opt.synmaxcol = 512
 
+-- Neovide GUI font and rendering settings (ignored by terminal Neovim)
+if vim.g.neovide then
+  -- Font family, point size, hinting, and edging (comma-separated fallbacks supported)
+  vim.o.guifont = "SauceCodePro Nerd Font:h14:#h-slight:#e-subpixelantialias"
+
+  -- Extra vertical spacing between lines (in pixels)
+  vim.opt.linespace = 0
+
+  -- Runtime zoom multiplier and text weight/contrast tuning
+  vim.g.neovide_scale_factor = 1.0
+  vim.g.neovide_text_gamma = 0.0
+  vim.g.neovide_text_contrast = 0.5
+end
+
 -- =============================================================================
 -- Disabled (migrated from legacy vimrc for future reference)
 -- =============================================================================
