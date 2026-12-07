@@ -1,0 +1,11 @@
+-- The 'pcall' allows private (local) overrides of the configuration,
+-- that is not tracked by the git. Useful for work-specific tweaks, etc.
+--
+-- It will automatically load ~/.config/nvim/lua/config/local.lua file,
+-- if it exists and ignore the error if does not.
+--
+-- NOTE: It will also silence syntax or runtime errors inside local.lua.
+--       If a local override fails to apply, run
+--       :lua require("config.local")
+--       to print the error.
+pcall(require, "config.local")

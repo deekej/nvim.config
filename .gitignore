@@ -1,0 +1,9 @@
+# Local machine / private overrides (never commit)
+lua/config/local.lua
+
+# OS & editor artifacts
+.DS_Store
+*.swp
+*.swo
+*~
+.luarc.json
