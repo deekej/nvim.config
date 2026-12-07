@@ -40,6 +40,15 @@ return {
     lazy = false,
     opts = {
       lazygit = { enabled = true },
+      image = {
+        enabled = true,
+        formats = { "png", "jpg", "jpeg", "gif", "bmp", "webp", "tiff", "heic", "avif" },
+        doc = {
+          enabled = true,
+          inline = true,
+          float = true,
+        },
+      },
       -- Disable modules covered by dedicated plugins
       explorer = { enabled = false },
       picker = { enabled = false },
