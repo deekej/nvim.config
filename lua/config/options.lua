@@ -102,6 +102,10 @@ if vim.g.neovide then
   vim.g.neovide_scale_factor = 1.0
   vim.g.neovide_text_gamma = 0.0
   vim.g.neovide_text_contrast = 0.5
+
+  -- Snappier cursor animations
+  vim.g.neovide_cursor_animation_length = 0.03
+  vim.g.neovide_cursor_trail_length = 0.06
 end
 
 -- =============================================================================
