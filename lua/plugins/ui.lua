@@ -1,14 +1,15 @@
 return {
   {
     "rebelot/kanagawa.nvim",
+    lazy = false,
     priority = 1000,
-    config = function()
-      require("kanagawa").setup({
-        compile = false,
-        commentStyle = { italic = true },
-        background = { dark = "wave", light = "lotus" },
-      })
-      vim.cmd.colorscheme("kanagawa-lotus")
+    opts = {
+      compile = false,
+      transparent = false,
+    },
+    config = function(_, opts)
+      require("kanagawa").setup(opts)
+      require("config.theme").sync(true)
     end,
   },
   {

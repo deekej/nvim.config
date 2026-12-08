@@ -12,6 +12,7 @@ Reference for orienting yourself when returning to update or debug this configur
 │   │   ├── options.lua         # Core Vim/Neovim options + RAM-backed state dirs + disabled legacy options
 │   │   ├── autocmds.lua        # Filetype rules, cursor restore, sensitive-file lockdown
 │   │   ├── keymaps.lua         # Custom keymaps + disabled legacy keymaps
+│   │   ├── theme.lua           # GNOME Dark Style sync & daytime theme persistence
 │   │   ├── lsp.lua             # Native Neovim 0.12 vim.lsp.config / vim.lsp.enable + LspAttach maps
 │   │   └── local.lua           # (Gitignored) Machine-specific / private overrides
 │   └── plugins/

@@ -9,6 +9,7 @@ vim.g.loaded_netrwPlugin = 1
 require("config.options")
 require("config.autocmds")
 require("config.keymaps")
+require("config.theme").setup()
 
 -- Bootstrap folke/lazy.nvim
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"

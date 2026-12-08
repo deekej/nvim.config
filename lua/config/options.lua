@@ -2,7 +2,7 @@ local opt = vim.opt
 
 -- Appearance & Encoding
 opt.termguicolors = true
-opt.background = "light"
+opt.background = "dark"
 opt.title = true
 opt.encoding = "utf-8"
 opt.fileencoding = "utf-8"
